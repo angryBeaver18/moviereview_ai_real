@@ -1,0 +1,11 @@
+.movies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 2rem;
+}
+
+.no-movies {
+  text-align: center;
+  padding: 2rem;
+  font-size: 2rem;
+}

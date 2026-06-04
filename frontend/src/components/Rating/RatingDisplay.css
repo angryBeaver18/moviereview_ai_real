@@ -1,0 +1,19 @@
+.rating-display {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    /* font-size: 1rem; */
+    font-weight: 500;
+}
+
+.static-star {
+    color: #FFD700;
+}
+
+.rating-value {
+    color: var(--text-primary);
+} 
+
+.votes-value {
+    /* font-size: 1 rem; */
+}

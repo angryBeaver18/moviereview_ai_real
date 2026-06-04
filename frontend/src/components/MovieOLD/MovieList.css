@@ -1,0 +1,43 @@
+.movie-list-container {
+    width: 100%;
+    margin-bottom: 2rem;
+
+}
+
+.movie-list-title {
+    margin-bottom: 1rem;
+    padding: 0 1rem;
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+
+.movie-list {
+    display: flex;
+    justify-content: space-between;
+    overflow-x: auto;
+    padding: 1rem;
+    gap: 1rem;
+}
+
+.movie-list::-webkit-scrollbar {
+    height: 8px;
+}
+
+.movie-list::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 4px;
+}
+
+.movie-list::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 4px;
+}
+
+.movie-list::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+.movie-link {
+    text-decoration: none;
+    color: inherit;
+}

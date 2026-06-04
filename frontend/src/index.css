@@ -1,0 +1,38 @@
+/* Глобальні стилі */
+:root {
+  /* Основні кольори */
+  --background-color: #D1B9B9;
+  --content-background-color: #C9A9A9;
+  /* Акцентні кольори */
+  --accent-dark: #6F2232; /* Темний акцент */
+  --accent-medium: #950740; /* Основний акцент */
+  --accent-light: #C3073F; /* Світлий акцент */
+  
+  /* Додаткові кольори */
+  --font-family: Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* Скидання стилів */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-size: 1rem;
+  color: rgb(255, 255, 255);
+}
+
+
+body {
+
+  font-family: var(--font-family);
+  background-color: var(--background-color);
+  color: var(--secondary-color);
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
